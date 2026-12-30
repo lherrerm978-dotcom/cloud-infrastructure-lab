@@ -1,1 +1,40 @@
 
+# AWS Cloud Infrastructure Lab – Network Design
+
+## Objective
+Design a secure AWS network infrastructure.
+
+## VPC "Red privada dentro de AWS"
+- Name: lab-vpc
+- CIDR: 10.0.0.0/16
+
+## Subnets
+
+### Public Subnet "Para alojar servidores conectividad pública DMZ"
+- CIDR: 10.0.1.0/24
+- Internet Gateway connectivity.
+
+### Private Subnet "Para alojar servidores que no son públicos LAN"
+- CIDR: 10.0.2.0/24
+- Internal resources.
+- No direct internet access initially.
+
+## Network Components
+- Internet Gateway
+- Public Route Table
+- Private Route Table
+- Security Groups "Firewall"
+
+## Security
+- Restrict SSH and RDP access.
+- Apply least privilege.
+- Keep internal resources private.
+
+## Future Improvements
+- NAT Gateway.
+- Multi-AZ architecture.
+- Site-to-Site VPN.
+- Terraform deployment.
+
+## Status
+Initial network design.
