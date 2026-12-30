@@ -31,7 +31,7 @@ Design a secure AWS network infrastructure.
 - Keep internal resources private.
 
 ## Future Improvements
-- NAT Gateway.
+- NAT Gateway. (Más adelante ya que tiene costos)
 - Multi-AZ architecture.
 - Site-to-Site VPN.
 - Terraform deployment.
