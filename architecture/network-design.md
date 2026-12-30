@@ -55,3 +55,52 @@ Initial network design.
 - Restrict inbound access.
 - Avoid exposing management ports to the internet.
 - Apply least privilege.
+
+## EC2 Windows Server Deployment
+
+- Instance name: lab-windows-ec2
+- Operating System: Windows Server 2022
+- Instance type: t3.medium
+- VPC: lab-vpc
+- Subnet: public-subnet
+- Security Group: windows-sg
+- Access: RDP (port 3389)
+- Storage: 30 GiB gp3
+
+### Objective
+Deploy and manage a Windows Server
+instance in AWS.
+
+EC2 Linux Deployment
+
+Instance name: lab-linux-ec2
+
+Operating System: Amazon Linux 2023
+
+Instance type: t3.micro
+
+VPC: lab-vpc
+
+Subnet: public-subnet
+
+Security Group: public-sg
+
+Access: SSH (port 22)
+
+Authentication: SSH key pair (lab-keypair)
+
+Storage: 8 GiB gp3
+
+Objective
+
+Deploy and manage a Linux virtual machine in a public AWS subnet.
+
+Administration
+
+Connect remotely using SSH and PuTTY.
+
+Identify the operating system and system resources.
+
+Update packages using DNF.
+
+Practice basic Linux system administration.****
