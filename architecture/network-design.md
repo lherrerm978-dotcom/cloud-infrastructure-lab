@@ -38,3 +38,20 @@ Design a secure AWS network infrastructure.
 
 ## Status
 Initial network design.
+
+## Security Groups
+
+### Public Security Group (Permitimos conexión SSH solo desde mi ip pública al servidor)
+- Name: public-sg
+- Allow SSH (port 22) only from trusted IP addresses.
+- Default outbound traffic allowed.
+
+### Private Security Group
+- Name: private-sg
+- No inbound access initially.
+- Default outbound traffic allowed.
+
+### Security principles
+- Restrict inbound access.
+- Avoid exposing management ports to the internet.
+- Apply least privilege.
