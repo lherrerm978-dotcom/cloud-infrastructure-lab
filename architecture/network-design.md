@@ -104,3 +104,32 @@ Identify the operating system and system resources.
 Update packages using DNF.
 
 Practice basic Linux system administration.****
+
+## Secure Remote Access
+
+### Linux – SSH
+- Protocol: SSH
+- Port: TCP 22
+- Security Group: public-sg
+- Source: Trusted IP only
+- Authentication: SSH key pair
+- User: ec2-user
+
+### Windows – RDP
+- Protocol: RDP
+- Port: TCP 3389
+- Security Group: windows-sg
+- Source: Trusted IP only
+- Authentication: Administrator password
+- Password retrieval: AWS EC2 key pair
+
+### Security Best Practices
+- Restrict administrative access to trusted IP addresses.
+- Never expose SSH or RDP to the entire internet.
+- Protect private SSH keys.
+- Use strong passwords.
+- Apply regular security updates.
+- Consider AWS Systems Manager Session Manager.
+
+### Status
+SSH and RDP access configured with restricted source IP addresses.
